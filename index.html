@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+
+    <!-- FILTERS -->
+    <div class="filters">
+      <button class="active" data-filter="none">All</button>
+      <button data-filter="grayscale(100%)">Grayscale</button>
+      <button data-filter="blur(2px)">Blur</button>
+      <button data-filter="sepia(100%)">Sepia</button>
+    </div>
+
+    <!-- CARDS -->
+    <div class="cards" id="cards">
+      <div class="loading" id="loading">Loading...</div>
+    </div>
+
+    <!-- PAGINATION -->
+    <div class="pagination">
+      <button id="prevBtn">Prev</button>
+      <h4 id="pageText">Page 1</h4>
+      <button id="nextBtn">Next</button>
+    </div>
+
+  </div>
+<script src="index.js"></script>
+</body>
+</html>
